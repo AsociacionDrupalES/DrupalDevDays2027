@@ -4,3 +4,6 @@ status: stable
 slots:
   cards:
     title: Cards
+props:
+  type: object
+  properties: {}

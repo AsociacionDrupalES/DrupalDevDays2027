@@ -5,3 +5,6 @@ status: stable
 slots:
   content:
     title: Content
+props:
+  type: object
+  properties: {}

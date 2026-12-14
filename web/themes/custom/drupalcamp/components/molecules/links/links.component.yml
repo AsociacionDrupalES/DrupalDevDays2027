@@ -4,3 +4,6 @@ status: stable
 slots:
   links:
     title: Links
+props:
+  type: object
+  properties: {}

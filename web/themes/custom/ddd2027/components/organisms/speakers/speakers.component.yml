@@ -9,3 +9,6 @@ replaces: 'drupalcamp:speakers'
 slots:
   speakers:
     title: Speakers
+props:
+  type: object
+  properties: {}

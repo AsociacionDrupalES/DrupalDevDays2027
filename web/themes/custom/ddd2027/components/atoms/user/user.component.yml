@@ -11,3 +11,6 @@ slots:
     title: Name
   avatar:
     title: Avatar
+props:
+  type: object
+  properties: {}

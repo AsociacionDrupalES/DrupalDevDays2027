@@ -17,3 +17,6 @@ libraryOverrides:
   js:
     https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js: { type: external, minified: true }
     carousel.js: {}
+props:
+  type: object
+  properties: {}

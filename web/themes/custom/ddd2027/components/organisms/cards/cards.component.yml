@@ -9,3 +9,6 @@ replaces: 'drupalcamp:cards'
 slots:
   cards:
     title: Cards
+props:
+  type: object
+  properties: {}

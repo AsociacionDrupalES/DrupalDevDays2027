@@ -7,3 +7,6 @@ libraryOverrides:
 slots:
   elements:
     title: Elements
+props:
+  type: object
+  properties: {}

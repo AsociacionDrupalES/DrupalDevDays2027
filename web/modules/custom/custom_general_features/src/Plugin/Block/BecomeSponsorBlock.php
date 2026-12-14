@@ -9,6 +9,7 @@ use Drupal\Core\Block\BlockBase;
 use Drupal\Core\Extension\ThemeExtensionList;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
+use Drupal\Core\Render\Markup;
 use Drupal\Core\StringTranslation\TranslatableMarkup;
 use Drupal\Core\Theme\ComponentPluginManager;
 use Drupal\Core\Theme\ThemeManagerInterface;
@@ -110,10 +111,19 @@ final class BecomeSponsorBlock extends BlockBase implements ContainerFactoryPlug
       '#component' => $theme . ':become_sponsor',
       '#props' => [
         'title' => $this->configuration['title'] ?? '',
-        'logo_svg' => $this->loadLogo($theme),
+        // The SVG is read from a file shipped with the theme, so it is
+        // trusted. Since ui_patterns 2.0.23 plain strings are escaped, so mark
+        // it explicitly as Markup to render it as SVG.
+        'logo_svg' => Markup::create($this->loadLogo($theme)),
       ],
       '#slots' => [
-        'text' => $this->configuration['body']['value'] ?? '',
+        // Filter the body through its text format (like any formatted text
+        // field) instead of passing a plain string, which would be escaped.
+        'text' => [
+          '#type' => 'processed_text',
+          '#text' => $this->configuration['body']['value'] ?? '',
+          '#format' => $this->configuration['body']['format'] ?? 'basic_html',
+        ],
       ],
     ];
     return $build;
