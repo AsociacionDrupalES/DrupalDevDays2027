@@ -4,3 +4,6 @@ status: stable
 slots:
   speakers:
     title: Speakers
+props:
+  type: object
+  properties: {}

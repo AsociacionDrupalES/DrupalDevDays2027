@@ -4,3 +4,6 @@ status: stable
 slots:
   slide:
     title: Slide
+props:
+  type: object
+  properties: {}

@@ -9,3 +9,6 @@ replaces: 'drupalcamp:carousel_slide'
 slots:
   slide:
     title: Slide
+props:
+  type: object
+  properties: {}

@@ -6,3 +6,6 @@ slots:
     title: Left column
   right_column:
     title: Right column
+props:
+  type: object
+  properties: {}
