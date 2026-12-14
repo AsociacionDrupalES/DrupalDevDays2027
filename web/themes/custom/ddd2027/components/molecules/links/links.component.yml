@@ -9,3 +9,6 @@ replaces: 'drupalcamp:links'
 slots:
   links:
     title: Links
+props:
+  type: object
+  properties: {}
