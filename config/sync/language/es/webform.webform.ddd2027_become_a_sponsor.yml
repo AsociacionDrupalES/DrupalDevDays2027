@@ -1,0 +1,15 @@
+title: 'Conviértete en patrocinador'
+description: '<p>DDD2027 - Conviértete en patrocinador</p>'
+elements: |
+  processed_text:
+    '#text': '<p>Asegura ya tu paquete de patrocinio y forma parte del motor que impulsa Drupal Developer Days 2027 Valencia.</p><p>¡Hagamos juntos de este evento un verdadero éxito!</p>'
+  name:
+    '#title': Nombre
+  e_mail:
+    '#title': 'Correo electrónico'
+  subject:
+    '#title': Asunto
+  your_message:
+    '#title': 'Tu mensaje'
+settings:
+  confirmation_message: '<h4 data-path-to-node="8"><b data-path-to-node="8" data-index-in-node="0"><strong>¡Muchas gracias por tu interés!</strong></b></h4><p data-path-to-node="9">Hemos recibido tu información correctamente. ¡Juntos haremos que este evento sea realmente excepcional!</p><p data-path-to-node="10">Nuestro equipo revisará tu solicitud y se pondrá en contacto contigo lo antes posible con todos los detalles sobre las opciones de patrocinio.</p>'

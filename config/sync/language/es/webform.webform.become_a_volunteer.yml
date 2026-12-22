@@ -1,0 +1,21 @@
+title: 'Hazte voluntario'
+description: '<p>DDD2027 - Hazte voluntario</p>'
+elements: |
+  processed_text:
+    '#text': '<p>Apúntate ya a nuestro equipo de voluntarios y forma parte del motor que impulsa Drupal Developer Days 2027 Valencia. ¡Hagamos juntos de este evento un verdadero éxito!</p>'
+  name:
+    '#title': Nombre
+  drupal_org_user:
+    '#title': 'Usuario de Drupal.org'
+  email:
+    '#title': 'Correo electrónico'
+  availiability:
+    '#title': Disponibilidad
+    '#options':
+      'May 25': '25 de mayo'
+      'May 26': '26 de mayo'
+      'May 27': '27 de mayo'
+      'May 28': '28 de mayo'
+      'May 29': '29 de mayo'
+settings:
+  confirmation_message: '<h4 data-path-to-node="8"><b data-path-to-node="8" data-index-in-node="0"><strong>¡Muchas gracias por tu interés!</strong></b></h4><p data-path-to-node="9,2,1,1,1">Hemos recibido tu información correctamente. ¡Juntos haremos que este evento sea realmente excepcional!</p><p data-path-to-node="9,2,1,1,2">Nuestro equipo revisará tu solicitud y se pondrá en contacto contigo lo antes posible con todos los detalles sobre los roles de voluntariado y los siguientes pasos.</p>'
